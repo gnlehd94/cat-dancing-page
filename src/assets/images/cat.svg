@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 고양이 몸통 -->
+  <ellipse cx="100" cy="130" rx="45" ry="40" fill="#FF9F43"/>
+
+  <!-- 고양이 머리 -->
+  <circle cx="100" cy="70" r="40" fill="#FF9F43"/>
+
+  <!-- 왼쪽 귀 -->
+  <polygon points="65,45 75,15 90,40" fill="#FF9F43"/>
+  <polygon points="70,42 77,22 85,40" fill="#FFB6B6"/>
+
+  <!-- 오른쪽 귀 -->
+  <polygon points="135,45 125,15 110,40" fill="#FF9F43"/>
+  <polygon points="130,42 123,22 115,40" fill="#FFB6B6"/>
+
+  <!-- 눈 -->
+  <ellipse cx="85" cy="65" rx="8" ry="10" fill="#2C3E50"/>
+  <ellipse cx="115" cy="65" rx="8" ry="10" fill="#2C3E50"/>
+
+  <!-- 눈 반짝임 -->
+  <circle cx="88" cy="62" r="3" fill="white"/>
+  <circle cx="118" cy="62" r="3" fill="white"/>
+
+  <!-- 코 -->
+  <ellipse cx="100" cy="78" rx="5" ry="4" fill="#E74C3C"/>
+
+  <!-- 입 -->
+  <path d="M 92 85 Q 100 92 108 85" stroke="#2C3E50" stroke-width="2" fill="none"/>
+
+  <!-- 수염 -->
+  <line x1="55" y1="75" x2="75" y2="78" stroke="#2C3E50" stroke-width="1.5"/>
+  <line x1="55" y1="82" x2="75" y2="82" stroke="#2C3E50" stroke-width="1.5"/>
+  <line x1="125" y1="78" x2="145" y2="75" stroke="#2C3E50" stroke-width="1.5"/>
+  <line x1="125" y1="82" x2="145" y2="82" stroke="#2C3E50" stroke-width="1.5"/>
+
+  <!-- 왼쪽 팔 -->
+  <ellipse cx="55" cy="120" rx="12" ry="25" fill="#FF9F43" transform="rotate(-20, 55, 120)"/>
+
+  <!-- 오른쪽 팔 -->
+  <ellipse cx="145" cy="120" rx="12" ry="25" fill="#FF9F43" transform="rotate(20, 145, 120)"/>
+
+  <!-- 왼쪽 발 -->
+  <ellipse cx="75" cy="170" rx="15" ry="10" fill="#FF9F43"/>
+
+  <!-- 오른쪽 발 -->
+  <ellipse cx="125" cy="170" rx="15" ry="10" fill="#FF9F43"/>
+
+  <!-- 꼬리 -->
+  <path d="M 145 140 Q 180 120 175 90" stroke="#FF9F43" stroke-width="12" fill="none" stroke-linecap="round"/>
+
+  <!-- 배 무늬 -->
+  <ellipse cx="100" cy="135" rx="25" ry="20" fill="#FFEAA7"/>
+</svg>

@@ -1,0 +1,269 @@
+/* 춤추는 애니메이션 정의 */
+
+/* 좌우 흔들기 */
+@keyframes sway {
+  0%, 100% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+
+/* 점프 애니메이션 */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-30px);
+  }
+}
+
+/* 크기 변화 (펄스) */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+/* 종합 댄스 애니메이션 */
+@keyframes dance {
+  0% {
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+  15% {
+    transform: translateY(-20px) rotate(-10deg) scale(1.05);
+  }
+  30% {
+    transform: translateY(0) rotate(10deg) scale(1);
+  }
+  45% {
+    transform: translateY(-15px) rotate(-5deg) scale(1.08);
+  }
+  60% {
+    transform: translateY(0) rotate(5deg) scale(1);
+  }
+  75% {
+    transform: translateY(-25px) rotate(-8deg) scale(1.05);
+  }
+  100% {
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+}
+
+/* 반짝이는 배경 효과 */
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 음표 애니메이션 */
+@keyframes float-note {
+  0% {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-100px) rotate(20deg);
+  }
+}
+
+/* 고양이 컨테이너 스타일 */
+.dancing-cat-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  position: relative;
+}
+
+.cat-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cat-image {
+  width: 200px;
+  height: 200px;
+  will-change: transform;
+}
+
+.cat-image.dancing {
+  animation: dance 1s ease-in-out infinite;
+}
+
+.cat-image.paused {
+  animation-play-state: paused;
+}
+
+/* 음표 이펙트 */
+.music-notes {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.note {
+  position: absolute;
+  font-size: 24px;
+  animation: float-note 2s ease-out infinite;
+}
+
+.note:nth-child(1) {
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.note:nth-child(2) {
+  right: 10%;
+  animation-delay: 0.5s;
+}
+
+.note:nth-child(3) {
+  left: 30%;
+  animation-delay: 1s;
+}
+
+.note:nth-child(4) {
+  right: 30%;
+  animation-delay: 1.5s;
+}
+
+/* 제어 버튼 스타일 */
+.controls {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.control-btn {
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  color: white;
+  background: linear-gradient(135deg, #FF6B6B, #FF8E53);
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+}
+
+.control-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255, 107, 107, 0.6);
+}
+
+.control-btn:active {
+  transform: translateY(0);
+}
+
+.control-btn.playing {
+  background: linear-gradient(135deg, #4ECDC4, #44A08D);
+  box-shadow: 0 4px 15px rgba(78, 205, 196, 0.4);
+}
+
+.control-btn.playing:hover {
+  box-shadow: 0 6px 20px rgba(78, 205, 196, 0.6);
+}
+
+/* 타이틀 스타일 */
+.title {
+  font-size: 2.5rem;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* 설명 텍스트 */
+.description {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+  }
+
+  .cat-image {
+    width: 150px;
+    height: 150px;
+  }
+
+  .control-btn {
+    padding: 12px 25px;
+    font-size: 16px;
+  }
+
+  .note {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .cat-image {
+    width: 120px;
+    height: 120px;
+  }
+
+  .control-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .description {
+    font-size: 0.9rem;
+    padding: 0 20px;
+  }
+
+  .note {
+    font-size: 16px;
+  }
+}
+
+/* 데스크탑 대형 화면 */
+@media (min-width: 1200px) {
+  .cat-image {
+    width: 250px;
+    height: 250px;
+  }
+
+  .title {
+    font-size: 3rem;
+  }
+}
+
+/* 접근성 - 모션 감소 선호 시 */
+@media (prefers-reduced-motion: reduce) {
+  .cat-image.dancing {
+    animation: none;
+  }
+
+  .note {
+    animation: none;
+  }
+}
